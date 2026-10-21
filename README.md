@@ -107,11 +107,11 @@
 ](https://tryhackme.com/module/windows-fundamentals)
 ### 📺 Latest YouTube Videos
 <!-- YOUTUBE:START -->
-- [How I HACKED into NASA Server Ethically &lpar;React2Shell&rpar; - Remote Code Execution](https://www.youtube.com/watch?v=3-VvPJUl4NQ)
-- [Kerberos Authentication &amp; Its Misconfigurations – &lpar;Active Directory Pentesting - OSCP&rpar;](https://www.youtube.com/watch?v=oSMhTDFbfsA)
-- [Covertly Transfer Files using Brave Browser Sync &lpar;Red Teaming Technique&rpar; - Ethical Hacking](https://www.youtube.com/watch?v=naAJ2q_00sk)
-- [I Gave AI Full Control of My Kali Linux &lpar;AI-Powered Kali Linux Setup Demo&rpar;](https://www.youtube.com/watch?v=vaPuDnfwZE0)
-- [How I got free OSCP directly from @OffSecTraining | Demanded Hacking Certification](https://www.youtube.com/watch?v=8BnOxdsT7qY)
+- [Hacker vs Swordsman: One Night to Save the City | Animated Short Film](https://www.youtube.com/watch?v=8-oUKKMWu-U)
+- [I Hacked the Hacker 😳 &lpar;Then I Woke Up&rpar; — How to Actually Learn Hacking | Ep 07 | Cyber Oops!](https://www.youtube.com/watch?v=smTxNap34nI)
+- [Post the Memory, Not the Moment: Social Media Safety Tips That Actually Work | Ep 06 | Cyber Oops!](https://www.youtube.com/watch?v=BdQ17OFExhA)
+- [Deepfake Video Calls, AI Phishing &amp; Malicious Repos — Explained Simply | Ep 05 | Cyber Oops!](https://www.youtube.com/watch?v=-ljOigbdFbA)
+- [Caller ID Lies &amp; OTP Theft Explained | Ep 4 | Cyber Oops!](https://www.youtube.com/watch?v=TLS-d6DBF6o)
 <!-- YOUTUBE:END -->
 ### 📕 Latest Blog posts
 <!-- BLOG-POST-LIST:START -->
