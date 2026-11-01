@@ -107,7 +107,7 @@
 ](https://tryhackme.com/module/windows-fundamentals)
 ### 📺 Latest YouTube Videos
 <!-- YOUTUBE:START -->
-- [Hacker vs Swordsman: One Night to Save the City | Animated Short Film](https://www.youtube.com/watch?v=8-oUKKMWu-U)
+- [Every Hack in This Cartoon Really Happened — Blackout Protocol | Animated Short Film](https://www.youtube.com/watch?v=8-oUKKMWu-U)
 - [I Hacked the Hacker 😳 &lpar;Then I Woke Up&rpar; — How to Actually Learn Hacking | Ep 07 | Cyber Oops!](https://www.youtube.com/watch?v=smTxNap34nI)
 - [Post the Memory, Not the Moment: Social Media Safety Tips That Actually Work | Ep 06 | Cyber Oops!](https://www.youtube.com/watch?v=BdQ17OFExhA)
 - [Deepfake Video Calls, AI Phishing &amp; Malicious Repos — Explained Simply | Ep 05 | Cyber Oops!](https://www.youtube.com/watch?v=-ljOigbdFbA)
