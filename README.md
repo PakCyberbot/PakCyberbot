@@ -107,11 +107,11 @@
 ](https://tryhackme.com/module/windows-fundamentals)
 ### 📺 Latest YouTube Videos
 <!-- YOUTUBE:START -->
+- [SQL Injection Full Course: From Beginner to Expert](https://www.youtube.com/watch?v=qAHW7zYr3ZE)
 - [15 Cyber Laws Every Ethical Hacker Must Know #shorts](https://www.youtube.com/shorts/VzedhqwZ0Bo)
 - [Free All-in-One Life Manager: No Account, No Subscription](https://www.youtube.com/watch?v=huYh2clBvJs)
 - [Every Hack in This Cartoon Really Happened — Blackout Protocol | Animated Short Film](https://www.youtube.com/watch?v=8-oUKKMWu-U)
 - [I Hacked the Hacker 😳 &lpar;Then I Woke Up&rpar; — How to Actually Learn Hacking | Ep 07 | Cyber Oops!](https://www.youtube.com/watch?v=smTxNap34nI)
-- [Post the Memory, Not the Moment: Social Media Safety Tips That Actually Work | Ep 06 | Cyber Oops!](https://www.youtube.com/watch?v=BdQ17OFExhA)
 <!-- YOUTUBE:END -->
 ### 📕 Latest Blog posts
 <!-- BLOG-POST-LIST:START -->
